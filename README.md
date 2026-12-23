@@ -1,16 +1,16 @@
-# PKP Studio
+# PKP Studio Tools
 
-Production tools by VFX Supervisor Pavan Kumar Potluri (21 years in film VFX, 7 at Sony Pictures Imageworks).
-Buy on the [tools page](https://pa1potluri.github.io/tools/): pay by UPI and get your licence key and download link.
-Downloads are in [Releases](https://github.com/pa1potluri/pkp-studio/releases) and need a licence key.
+Windows tools built on real productions by VFX Supervisor Pavan Kumar Potluri (21 years in film, 7 at Sony Pictures Imageworks).
 
-| Tool | What it does | AI models |
-|---|---|---|
-| Step Narrator | Records your clicks and keys and writes narration + subtitles for tutorial videos | none |
-| Style Track | Paint a few keyframes, and it carries your look across the whole video | uses its own trained style (NVIDIA GPU) |
-| Paper Cut Studio | Layered paper-cut pictures → animated video, live preview | [1 free model](models/paper-cut-studio.md) |
-| Painting Studio | Still pictures → living paintings with depth, camera moves, light and transitions | [4 free models](models/painting-studio.md) |
-| RPM Studio (coming) | Idea → lyrics → AI song → your own voice → finished mix | [plan and models](models/rpm-studio.md) |
+**[Buy a licence](https://pa1potluri.github.io/tools/)**: one payment, no subscription, one person per licence. You get the download link and your licence key by email.
 
-Every AI model the tools use is free and open. The installers download each one from its official
-page, and the model pages above list where it comes from and its licence.
+| Tool | What it does | India | Abroad |
+|---|---|---|---|
+| Step Narrator | Records your clicks and keys and writes narration and subtitles for tutorial videos | ₹499 | $15 |
+| Style Track | Paint a few keyframes, and it carries your look across the whole video (NVIDIA graphics card, 8 GB) | ₹1,499 | $39 |
+| Painting Studio | Turns still pictures into moving shots, with depth, camera moves, light and transitions | ₹1,999 | $49 |
+| Paper Cut Studio | Animates layered paper art with a live preview | ₹999 | $25 |
+
+The installers in [Releases](https://github.com/pa1potluri/pkp-studio/releases) need a licence key to run.
+
+Some tools download open AI models from their official pages during setup. The sources and licences are listed for [Painting Studio](models/painting-studio.md) and [Paper Cut Studio](models/paper-cut-studio.md).
