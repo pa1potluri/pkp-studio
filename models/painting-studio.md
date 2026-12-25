@@ -9,11 +9,11 @@ never need to find them yourself. They all run on the **CPU**, so no graphics ca
 | What it does in the Studio | Model | Size | Licence | Official page |
 |---|---|---|---|---|
 | Depth (what is near, what is far) | Depth Anything V2 Small | 100 MB | Apache-2.0 | [depth-anything/Depth-Anything-V2-Small-hf](https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf) |
-| Cut out people and objects | ISNet general-use (via rembg) | 170 MB | Apache-2.0 | [rembg releases](https://github.com/danielgatis/rembg/releases/tag/v0.0.0) |
+| Cut out people and objects | BiRefNet lite (via rembg) | 224 MB | MIT | [rembg releases](https://github.com/danielgatis/rembg/releases/tag/v0.0.0) |
 | Fill the hole behind a cut-out | LaMa (ONNX) | 198 MB | Apache-2.0 | [Carve/LaMa-ONNX](https://huggingface.co/Carve/LaMa-ONNX) |
 | Click-to-cut (point at what you want) | MobileSAM (ONNX encoder + decoder) | 43 MB | MIT | [Acly/MobileSAM](https://huggingface.co/Acly/MobileSAM) |
 
-Total: about **520 MB** of models, plus about 1 GB for Python and the AI engine (PyTorch for CPU).
+Total: about **560 MB** of models, plus about 1 GB for Python and the AI engine (PyTorch for CPU).
 
 ## Install
 
@@ -33,7 +33,7 @@ Depth maps, layers and renders are saved next to your pictures.
 Put them here, inside the install folder (default `%LOCALAPPDATA%\Programs\PKP Studio\Painting Studio`):
 
 ```
-models\rembg\isnet-general-use.onnx
+models\rembg\models\birefnet-general-lite\birefnet-general-lite.onnx
 models\lama\lama_fp32.onnx
 models\sam\mobile_sam_image_encoder.onnx
 models\sam\sam_mask_decoder_multi.onnx
